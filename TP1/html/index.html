@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Web con Css</title>
+</head>
+<body>
+    <h1>Mi primera pagina web con JavaScript</h1>
+    <p>Abre la consola para ver el resultado</p>
+    <script>
+        const s = document.createElement('script');
+        s.src = '../js/script.js?cb=' + Date.now();
+        s.async = false;
+        document.body.appendChild(s);
+        
+    </script>
+</body>
+</html>
